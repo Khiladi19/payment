@@ -2,7 +2,7 @@ import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const API = axios.create({
-  baseURL: 'http://10.0.2.2:5050',
+  baseURL: 'https://payment-ks6y.onrender.com',
 });
 
 API.interceptors.request.use(async (config) => {
