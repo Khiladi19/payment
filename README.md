@@ -63,6 +63,19 @@ Each payment method stores **only relevant fields**.
 
 ---
 
+## 🖼️ Screenshots
+
+###  LoginScreen
+![Login](./images/login.png)
+
+###  Register Page
+![AddPayment](./images/addPayment.png)
+
+### 👤 Profile Page
+![Profile](./images/profile.png)
+
+---
+
 ## 📂 Project Structure
 
 ### Frontend
